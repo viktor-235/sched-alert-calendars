@@ -2914,4 +2914,18 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
  08/c583x325/E7iHOTtmxmfP3tDoMvwW-g/nri_world_of_darkness_vypusk_3_final_
  main.jpg?1794439452
 END:VEVENT
+BEGIN:VEVENT
+UID:2583@stopgame.sched-alert-bot
+DTSTAMP:20261129T141500Z
+LAST-MODIFIED:20261129T141500Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261202T180000
+DTEND;TZID=Europe/Moscow:20261202T200000
+SUMMARY:[Взвешенный Ответ]
+DESCRIPTION:Михаил Галкин\, Зулин\, Дмитрий Карнов\n\nTwitch: https://www
+ .twitch.tv/stopgameru\nYouTube: https://www.youtube.com/@StopgameRuOnlin
+ e/live\nВеб-календарь: https://viktor-235.github.io/sched-alert-calendar
+ s/stopgame/\nStopGame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+END:VEVENT
 END:VCALENDAR
