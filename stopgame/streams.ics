@@ -2876,9 +2876,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
 END:VEVENT
 BEGIN:VEVENT
 UID:2575@stopgame.sched-alert-bot
-DTSTAMP:20261124T223200Z
-LAST-MODIFIED:20261124T223200Z
-SEQUENCE:0
+DTSTAMP:20261129T113100Z
+LAST-MODIFIED:20261129T113100Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261129T150000
 DTEND;TZID=Europe/Moscow:20261129T170000
 SUMMARY:УВИДЕТЬ ВСЁ\, ПЛЕТЁНЫЙ МУЖ | Поцелуй дракона\, Восставший из Ада 
@@ -2890,7 +2890,7 @@ DESCRIPTION:Илья Шарифов\, Максим Солодилов\, Кате
  ule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
- 25/c583x325/5LvSH9X94PtIUeIXjKR1SQ/KsDKupIN.jpg?1795559470
+ 25/c583x325/5LvSH9X94PtIUeIXjKR1SQ/KsDKupIN.jpg?1795951809
 END:VEVENT
 BEGIN:VEVENT
 UID:2519@stopgame.sched-alert-bot
