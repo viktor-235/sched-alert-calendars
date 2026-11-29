@@ -2894,9 +2894,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
 END:VEVENT
 BEGIN:VEVENT
 UID:2519@stopgame.sched-alert-bot
-DTSTAMP:20261111T232500Z
-LAST-MODIFIED:20261111T232500Z
-SEQUENCE:4
+DTSTAMP:20261129T143100Z
+LAST-MODIFIED:20261129T143100Z
+SEQUENCE:5
 DTSTART;TZID=Europe/Moscow:20261129T180000
 DTEND;TZID=Europe/Moscow:20261129T200000
 SUMMARY:НРИ. World of Darkness. [Выпуск #3\, ФИНАЛ]
@@ -2912,7 +2912,7 @@ DESCRIPTION:Клинки наших героев уже занесены над 
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
  08/c583x325/E7iHOTtmxmfP3tDoMvwW-g/nri_world_of_darkness_vypusk_3_final_
- main.jpg?1794439452
+ main.jpg?1795962609
 END:VEVENT
 BEGIN:VEVENT
 UID:2583@stopgame.sched-alert-bot
