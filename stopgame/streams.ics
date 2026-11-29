@@ -2894,11 +2894,11 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
 END:VEVENT
 BEGIN:VEVENT
 UID:2519@stopgame.sched-alert-bot
-DTSTAMP:20261129T150400Z
-LAST-MODIFIED:20261129T150400Z
-SEQUENCE:7
-DTSTART;TZID=Europe/Moscow:20261129T180000
-DTEND;TZID=Europe/Moscow:20261129T200000
+DTSTAMP:20261129T231814Z
+LAST-MODIFIED:20261129T231814Z
+SEQUENCE:8
+DTSTART;TZID=Europe/Moscow:20261129T180400
+DTEND;TZID=Europe/Moscow:20261130T021814
 SUMMARY:НРИ. World of Darkness. [Выпуск #3\, ФИНАЛ]
 DESCRIPTION:Клинки наших героев уже занесены над головой их же Шерифа. Вы
  стрелы гремят по обшивке их верной машины\, а из реки выходит троица ужа
@@ -2916,22 +2916,22 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
 END:VEVENT
 BEGIN:VEVENT
 UID:2578@stopgame.sched-alert-bot
-DTSTAMP:20261129T174000Z
-LAST-MODIFIED:20261129T174000Z
-SEQUENCE:0
+DTSTAMP:20261129T231800Z
+LAST-MODIFIED:20261129T231800Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261130T150000
 DTEND;TZID=Europe/Moscow:20261130T170000
 SUMMARY:Guild Wars 2: Это Китай? [ММОрафон]
 DESCRIPTION:Как говорил про трейлер этого дополнения наш монтажёр Тин «Да
   этот ваш Guild Wars 2 азиатщина цветастая\, я в такое не играю!».\n\nИл
- ья Шарифов\, Алексей Ермолаев\n\nTwitch: https://www.twitch.tv/stopgamer
- u\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календар
- ь: https://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopGam
- e: https://stopgame.ru/live_schedule
+ ья Шарифов\, Алексей Ермолаев\, Зулин\n\nTwitch: https://www.twitch.tv/s
+ topgameru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-
+ календарь: https://viktor-235.github.io/sched-alert-calendars/stopgame/\
+ nStopGame: https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
  30/c583x325/HUNqZvLktaHV3piYXtzu5g/guild_wars_2_eto_kitay_mmorafon_main.
- jpg?1795973976
+ jpg?1795994250
 END:VEVENT
 BEGIN:VEVENT
 UID:2583@stopgame.sched-alert-bot
