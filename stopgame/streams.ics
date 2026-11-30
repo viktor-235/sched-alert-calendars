@@ -2984,4 +2984,20 @@ URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
  29/c583x325/aeC6_Q9dOK6WcHv6LqjGuw/_1v05w_.jpg?1795961957
 END:VEVENT
+BEGIN:VEVENT
+UID:2495@stopgame.sched-alert-bot
+DTSTAMP:20261130T124200Z
+LAST-MODIFIED:20261130T124200Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261206T180000
+DTEND;TZID=Europe/Moscow:20261206T200000
+SUMMARY:СГЧГК ZERO
+DESCRIPTION:Редакция\n\nTwitch: https://www.twitch.tv/stopgameru\nYouTube
+ : https://www.youtube.com/@StopgameRuOnline/live\nВеб-календарь: https:/
+ /viktor-235.github.io/sched-alert-calendars/stopgame/\nStopGame: https:/
+ /stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
+ 30/c583x325/M7ooRkYFB1TQC58qSNsZbA/kLjTqX43.jpg?1796042509
+END:VEVENT
 END:VCALENDAR
