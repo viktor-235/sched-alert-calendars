@@ -2916,11 +2916,11 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
 END:VEVENT
 BEGIN:VEVENT
 UID:2578@stopgame.sched-alert-bot
-DTSTAMP:20261130T120700Z
-LAST-MODIFIED:20261130T120700Z
-SEQUENCE:4
-DTSTART;TZID=Europe/Moscow:20261130T150000
-DTEND;TZID=Europe/Moscow:20261130T170000
+DTSTAMP:20261130T150900Z
+LAST-MODIFIED:20261130T150900Z
+SEQUENCE:5
+DTSTART;TZID=Europe/Moscow:20261130T150700
+DTEND;TZID=Europe/Moscow:20261130T180900
 SUMMARY:Guild Wars 2: Это Китай? [ММОрафон]
 DESCRIPTION:Как говорил про трейлер этого дополнения наш монтажёр Тин «Да
   этот ваш Guild Wars 2 азиатщина цветастая\, я в такое не играю!».\n\nИл
