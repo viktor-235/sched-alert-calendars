@@ -2916,9 +2916,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
 END:VEVENT
 BEGIN:VEVENT
 UID:2578@stopgame.sched-alert-bot
-DTSTAMP:20261129T231800Z
-LAST-MODIFIED:20261129T231800Z
-SEQUENCE:1
+DTSTAMP:20261130T113200Z
+LAST-MODIFIED:20261130T113200Z
+SEQUENCE:2
 DTSTART;TZID=Europe/Moscow:20261130T150000
 DTEND;TZID=Europe/Moscow:20261130T170000
 SUMMARY:Guild Wars 2: Это Китай? [ММОрафон]
@@ -2931,7 +2931,7 @@ DESCRIPTION:Как говорил про трейлер этого дополн�
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
  30/c583x325/HUNqZvLktaHV3piYXtzu5g/guild_wars_2_eto_kitay_mmorafon_main.
- jpg?1795994250
+ jpg?1796038269
 END:VEVENT
 BEGIN:VEVENT
 UID:2583@stopgame.sched-alert-bot
