@@ -2954,6 +2954,20 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
  30/c583x325/CBxxdLHIsPrB0wiChkynJw/BIBO5j9Vp.jpg?1796034525
 END:VEVENT
 BEGIN:VEVENT
+UID:2583@stopgame.sched-alert-bot
+DTSTAMP:20261201T141900Z
+LAST-MODIFIED:20261201T141900Z
+SEQUENCE:2
+DTSTART;TZID=Europe/Moscow:20261204T180000
+DTEND;TZID=Europe/Moscow:20261204T200000
+SUMMARY:[Взвешенный Ответ]
+DESCRIPTION:Михаил Галкин\, Зулин\, Дмитрий Карнов\n\nTwitch: https://www
+ .twitch.tv/stopgameru\nYouTube: https://www.youtube.com/@StopgameRuOnlin
+ e/live\nВеб-календарь: https://viktor-235.github.io/sched-alert-calendar
+ s/stopgame/\nStopGame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+END:VEVENT
+BEGIN:VEVENT
 UID:2588@stopgame.sched-alert-bot
 DTSTAMP:20261129T142000Z
 LAST-MODIFIED:20261129T142000Z
