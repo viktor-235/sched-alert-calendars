@@ -2935,9 +2935,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
 END:VEVENT
 BEGIN:VEVENT
 UID:2584@stopgame.sched-alert-bot
-DTSTAMP:20261130T102900Z
-LAST-MODIFIED:20261130T102900Z
-SEQUENCE:0
+DTSTAMP:20261207T142209Z
+LAST-MODIFIED:20261207T142209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261203T180000
 DTEND;TZID=Europe/Moscow:20261203T200000
 SUMMARY:100 смертей. The First Berserker: Khazan [Заход#3]
@@ -2955,9 +2955,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
 END:VEVENT
 BEGIN:VEVENT
 UID:2583@stopgame.sched-alert-bot
-DTSTAMP:20261201T141900Z
-LAST-MODIFIED:20261201T141900Z
-SEQUENCE:2
+DTSTAMP:20261207T142209Z
+LAST-MODIFIED:20261207T142209Z
+SEQUENCE:3
 DTSTART;TZID=Europe/Moscow:20261204T180000
 DTEND;TZID=Europe/Moscow:20261204T200000
 SUMMARY:[Взвешенный Ответ]
@@ -2969,9 +2969,9 @@ URL:https://www.twitch.tv/stopgameru
 END:VEVENT
 BEGIN:VEVENT
 UID:2588@stopgame.sched-alert-bot
-DTSTAMP:20261129T142000Z
-LAST-MODIFIED:20261129T142000Z
-SEQUENCE:0
+DTSTAMP:20261207T142209Z
+LAST-MODIFIED:20261207T142209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261204T230000
 DTEND;TZID=Europe/Moscow:20261205T010000
 SUMMARY:Карновал квестов. Blade Runner
@@ -2986,9 +2986,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
 END:VEVENT
 BEGIN:VEVENT
 UID:2495@stopgame.sched-alert-bot
-DTSTAMP:20261130T124200Z
-LAST-MODIFIED:20261130T124200Z
-SEQUENCE:0
+DTSTAMP:20261207T142209Z
+LAST-MODIFIED:20261207T142209Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261206T180000
 DTEND;TZID=Europe/Moscow:20261206T200000
 SUMMARY:СГЧГК ZERO
@@ -2999,5 +2999,107 @@ DESCRIPTION:Редакция\n\nTwitch: https://www.twitch.tv/stopgameru\nYouTub
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
  30/c583x325/M7ooRkYFB1TQC58qSNsZbA/kLjTqX43.jpg?1796042509
+END:VEVENT
+BEGIN:VEVENT
+UID:2594@stopgame.sched-alert-bot
+DTSTAMP:20261207T142201Z
+LAST-MODIFIED:20261207T142201Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261207T180000
+DTEND;TZID=Europe/Moscow:20261207T200000
+SUMMARY:Нешуточная дуэль #2. Победи или поплачь
+DESCRIPTION:Несколько испытаний\, два игрока и лишь один победитель.\n\nИ
+ ван Лоев\, Cheezzy fioletovaya boroda\, Дмитрий Карнов\, mixam0\n\nTwitc
+ h: https://www.twitch.tv/stopgameru\nYouTube: https://www.youtube.com/@S
+ topgameRuOnline/live\nВеб-календарь: https://viktor-235.github.io/sched-
+ alert-calendars/stopgame/\nStopGame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 03/c583x325/0B2ZLNbcTkH4H--cdlV7yg/qiRlwSuW.jpg?1796287700
+END:VEVENT
+BEGIN:VEVENT
+UID:2605@stopgame.sched-alert-bot
+DTSTAMP:20261207T142201Z
+LAST-MODIFIED:20261207T142201Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261209T180000
+DTEND;TZID=Europe/Moscow:20261209T200000
+SUMMARY:[Взвешенный Ответ]
+DESCRIPTION:Даём ответы на вопросы\, которые никто не задавал.\n\nМихаил 
+ Галкин\, Зулин\, Дмитрий Карнов\n\nTwitch: https://www.twitch.tv/stopgam
+ eru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календ
+ арь: https://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopG
+ ame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+END:VEVENT
+BEGIN:VEVENT
+UID:2600@stopgame.sched-alert-bot
+DTSTAMP:20261207T142201Z
+LAST-MODIFIED:20261207T142201Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261211T033000
+DTEND;TZID=Europe/Moscow:20261211T053000
+SUMMARY:TGA 2026
+DESCRIPTION:Джефф Кили снова рассказывает и показывает\, куда двигается и
+ ндустрия.\n\nРедакция\n\nTwitch: https://www.twitch.tv/stopgameru\nYouTu
+ be: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календарь: https
+ ://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopGame: https
+ ://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+END:VEVENT
+BEGIN:VEVENT
+UID:2557@stopgame.sched-alert-bot
+DTSTAMP:20261207T142201Z
+LAST-MODIFIED:20261207T142201Z
+SEQUENCE:4
+DTSTART;TZID=Europe/Moscow:20261211T180000
+DTEND;TZID=Europe/Moscow:20261211T200000
+SUMMARY:Syphon Filter 2 [Ретрореквест]
+DESCRIPTION:Традиционное ежепятничное погружение в уютную ностальгию. Пре
+ даёмся любви к старине и лампово общаемся. Тема «Ретрореквеста» у нас в 
+ блогах: правила\, прошлые эфиры\, текущее состояние списка реквестов и м
+ ногое другое!\n\nИван Лоев\, Ян Грибович\n\nTwitch: https://www.twitch.t
+ v/stopgameru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВ
+ еб-календарь: https://viktor-235.github.io/sched-alert-calendars/stopgam
+ e/\nStopGame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
+ 20/c583x325/kzRAhSSXmaREUZHikdsPxA/syphon_filter_2_retrorekvest_main.jpg
+ ?1796632548
+END:VEVENT
+BEGIN:VEVENT
+UID:2606@stopgame.sched-alert-bot
+DTSTAMP:20261207T142202Z
+LAST-MODIFIED:20261207T142202Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261211T230000
+DTEND;TZID=Europe/Moscow:20261212T010000
+SUMMARY:Карновал квестов. Blade Runner (эфир второй)
+DESCRIPTION:Рэй Маккой (жёстко) идёт по дождливому следу репликантов под 
+ музыку Вангелиса.\n\nДмитрий Карнов\n\nTwitch: https://www.twitch.tv/sto
+ pgameru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-ка
+ лендарь: https://viktor-235.github.io/sched-alert-calendars/stopgame/\nS
+ topGame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 07/c583x325/7Z5l4NkZHKX0OIt1rerjiw/Zsw5_8jK2.jpg?1796642610
+END:VEVENT
+BEGIN:VEVENT
+UID:2608@stopgame.sched-alert-bot
+DTSTAMP:20261207T142202Z
+LAST-MODIFIED:20261207T142202Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261212T210000
+DTEND;TZID=Europe/Moscow:20261212T230000
+SUMMARY:Индиана. UnMetal (эфир второй)
+DESCRIPTION:Легендарный оммаж на легендарную Metal Gear от легендарного К
+ одзимы (легенда).\n\nДмитрий Карнов\, Андрей Маковеев\n\nTwitch: https:/
+ /www.twitch.tv/stopgameru\nYouTube: https://www.youtube.com/@StopgameRuO
+ nline/live\nВеб-календарь: https://viktor-235.github.io/sched-alert-cale
+ ndars/stopgame/\nStopGame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 12/c583x325/3bB977k7bA_esR-5fk2QBQ/indiana_unmetal_efir_vtoroy_main.jpg?
+ 1796642780
 END:VEVENT
 END:VCALENDAR
