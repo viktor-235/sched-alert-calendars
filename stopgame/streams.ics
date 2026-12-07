@@ -3002,9 +3002,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
 END:VEVENT
 BEGIN:VEVENT
 UID:2594@stopgame.sched-alert-bot
-DTSTAMP:20261207T142201Z
-LAST-MODIFIED:20261207T142201Z
-SEQUENCE:0
+DTSTAMP:20261207T143200Z
+LAST-MODIFIED:20261207T143200Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261207T180000
 DTEND;TZID=Europe/Moscow:20261207T200000
 SUMMARY:Нешуточная дуэль #2. Победи или поплачь
@@ -3015,7 +3015,7 @@ DESCRIPTION:Несколько испытаний\, два игрока и ли�
  alert-calendars/stopgame/\nStopGame: https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 03/c583x325/0B2ZLNbcTkH4H--cdlV7yg/qiRlwSuW.jpg?1796287700
+ 03/c583x325/0B2ZLNbcTkH4H--cdlV7yg/qiRlwSuW.jpg?1796653868
 END:VEVENT
 BEGIN:VEVENT
 UID:2605@stopgame.sched-alert-bot
