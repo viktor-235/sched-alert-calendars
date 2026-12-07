@@ -3002,11 +3002,11 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
 END:VEVENT
 BEGIN:VEVENT
 UID:2594@stopgame.sched-alert-bot
-DTSTAMP:20261207T150900Z
-LAST-MODIFIED:20261207T150900Z
-SEQUENCE:3
-DTSTART;TZID=Europe/Moscow:20261207T180000
-DTEND;TZID=Europe/Moscow:20261207T200000
+DTSTAMP:20261207T175200Z
+LAST-MODIFIED:20261207T175200Z
+SEQUENCE:4
+DTSTART;TZID=Europe/Moscow:20261207T180900
+DTEND;TZID=Europe/Moscow:20261207T205200
 SUMMARY:Нешуточная дуэль #2. Победи или поплачь
 DESCRIPTION:Несколько испытаний\, два игрока и лишь один победитель.\n\nИ
  ван Лоев\, Cheezzy fioletovaya boroda\, Дмитрий Карнов\, mixam0\n\nTwitc
