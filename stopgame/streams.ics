@@ -3033,6 +3033,26 @@ DESCRIPTION:Даём ответы на вопросы\, которые никт�
 URL:https://www.twitch.tv/stopgameru
 END:VEVENT
 BEGIN:VEVENT
+UID:2601@stopgame.sched-alert-bot
+DTSTAMP:20261207T153200Z
+LAST-MODIFIED:20261207T153200Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261210T180000
+DTEND;TZID=Europe/Moscow:20261210T200000
+SUMMARY:100 смертей
+DESCRIPTION:Играем в игру пока счетчик смертей не дойдет до 100. Если сче
+ тчик дошел до 100\, а игра не пройдена - офаем с позором. За донаты вы м
+ ожете установить нам временные челленджи и повлиять на количество смерте
+ й. Все правила и игры на https://stopgame.ru/100lives\n\nАнастасия Коноп
+ лёва\, Александр Вилисов\n\nTwitch: https://www.twitch.tv/stopgameru\nYo
+ uTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календарь: ht
+ tps://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopGame: ht
+ tps://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 07/c583x325/Jy9FBibh6jvwdqlbKEc2yw/yCtbAPr.jpg?1796657483
+END:VEVENT
+BEGIN:VEVENT
 UID:2600@stopgame.sched-alert-bot
 DTSTAMP:20261207T142201Z
 LAST-MODIFIED:20261207T142201Z
