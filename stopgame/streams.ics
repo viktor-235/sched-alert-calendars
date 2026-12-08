@@ -3018,6 +3018,25 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  03/c583x325/0B2ZLNbcTkH4H--cdlV7yg/qiRlwSuW.jpg?1796653868
 END:VEVENT
 BEGIN:VEVENT
+UID:2595@stopgame.sched-alert-bot
+DTSTAMP:20261208T103300Z
+LAST-MODIFIED:20261208T103300Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261208T180000
+DTEND;TZID=Europe/Moscow:20261208T200000
+SUMMARY:Guns of Eschaton
+DESCRIPTION:Поговаривают\, что на Диком Западе выживали самые меткие и на
+ читанные. Так ли это? Узнаем в новом соулслайке Guns of Eschaton.\n\nАна
+ стасия Коноплёва\, Cheezzy fioletovaya boroda\n\nTwitch: https://www.twi
+ tch.tv/stopgameru\nYouTube: https://www.youtube.com/@StopgameRuOnline/li
+ ve\nВеб-календарь: https://viktor-235.github.io/sched-alert-calendars/st
+ opgame/\nStopGame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 08/c583x325/tfRPGSztE8OHxMBrNwNb_w/guns_of_eschaton_main_1796718916.jpg?
+ 1796725949
+END:VEVENT
+BEGIN:VEVENT
 UID:2605@stopgame.sched-alert-bot
 DTSTAMP:20261207T142201Z
 LAST-MODIFIED:20261207T142201Z
