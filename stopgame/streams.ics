@@ -3072,6 +3072,24 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  07/c583x325/Jy9FBibh6jvwdqlbKEc2yw/yCtbAPr.jpg?1796657483
 END:VEVENT
 BEGIN:VEVENT
+UID:2613@stopgame.sched-alert-bot
+DTSTAMP:20261208T181300Z
+LAST-MODIFIED:20261208T181300Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261210T230000
+DTEND;TZID=Europe/Moscow:20261211T010000
+SUMMARY:Dumpster Gang: Крошки еноты обносят хаты [Замес]
+DESCRIPTION:Pedro\, Pedro\, Pedro\, Pedro\, Pè Praticamente il meglio di 
+ Santa Fè Pedro\, Pedro\, Pedro\, Pedro\, Pè Fidati di me\n\nФлоппи\, VOK
+ SHO4KA\, Никита Босс\, mixam0\n\nTwitch: https://www.twitch.tv/stopgamer
+ u\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календар
+ ь: https://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopGam
+ e: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 08/c583x325/KWVcziWENfMT7EUN9etMnQ/YXygTXJAL.jpg?1796753533
+END:VEVENT
+BEGIN:VEVENT
 UID:2600@stopgame.sched-alert-bot
 DTSTAMP:20261207T142201Z
 LAST-MODIFIED:20261207T142201Z
