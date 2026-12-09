@@ -3038,18 +3038,21 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2605@stopgame.sched-alert-bot
-DTSTAMP:20261207T142201Z
-LAST-MODIFIED:20261207T142201Z
-SEQUENCE:0
+DTSTAMP:20261209T144400Z
+LAST-MODIFIED:20261209T144400Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261209T180000
 DTEND;TZID=Europe/Moscow:20261209T200000
-SUMMARY:[Взвешенный Ответ]
+SUMMARY:PUBG В-С-Ё // Concord 5 от ребят из Blizzard // Купи машину или R
+ TX 5090 [Взвешенный Ответ]
 DESCRIPTION:Даём ответы на вопросы\, которые никто не задавал.\n\nМихаил 
  Галкин\, Зулин\, Дмитрий Карнов\n\nTwitch: https://www.twitch.tv/stopgam
  eru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календ
  арь: https://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopG
  ame: https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 09/c583x325/7uNLnliN7RZPeGENc3_gFA/faGk9FFP.jpg?1796827388
 END:VEVENT
 BEGIN:VEVENT
 UID:2601@stopgame.sched-alert-bot
