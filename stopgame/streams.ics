@@ -3056,11 +3056,11 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2601@stopgame.sched-alert-bot
-DTSTAMP:20261210T181800Z
-LAST-MODIFIED:20261210T181800Z
-SEQUENCE:5
-DTSTART;TZID=Europe/Moscow:20261210T180600
-DTEND;TZID=Europe/Moscow:20261210T211800
+DTSTAMP:20261210T194500Z
+LAST-MODIFIED:20261210T194500Z
+SEQUENCE:6
+DTSTART;TZID=Europe/Moscow:20261210T180000
+DTEND;TZID=Europe/Moscow:20261210T200000
 SUMMARY:100 смертей. The First Berserker: Khazan [Заход#4]
 DESCRIPTION:Играем в игру пока счетчик смертей не дойдет до 100. Если сче
  тчик дошел до 100\, а игра не пройдена - офаем с позором. За донаты вы м
