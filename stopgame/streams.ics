@@ -3076,11 +3076,11 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2613@stopgame.sched-alert-bot
-DTSTAMP:20261210T200000Z
-LAST-MODIFIED:20261210T200000Z
-SEQUENCE:4
+DTSTAMP:20261210T231700Z
+LAST-MODIFIED:20261210T231700Z
+SEQUENCE:5
 DTSTART;TZID=Europe/Moscow:20261210T230000
-DTEND;TZID=Europe/Moscow:20261211T010000
+DTEND;TZID=Europe/Moscow:20261211T021700
 SUMMARY:Dumpster Gang: Крошки еноты обносят хаты [Замес]
 DESCRIPTION:Pedro\, Pedro\, Pedro\, Pedro\, Pè Praticamente il meglio di 
  Santa Fè Pedro\, Pedro\, Pedro\, Pedro\, Pè Fidati di me\n\nФлоппи\, VOK
