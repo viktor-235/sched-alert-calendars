@@ -3145,6 +3145,26 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  07/c583x325/7Z5l4NkZHKX0OIt1rerjiw/Zsw5_8jK2.jpg?1796642610
 END:VEVENT
 BEGIN:VEVENT
+UID:2599@stopgame.sched-alert-bot
+DTSTAMP:20261210T162700Z
+LAST-MODIFIED:20261210T162700Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261212T180000
+DTEND;TZID=Europe/Moscow:20261212T200000
+SUMMARY:Анимологи: Три блюда и десерт 🍒
+DESCRIPTION:Трио любителей японской анимации обсуждает повлиявшие на них 
+ полнометражные аниме\, а также делится своими травмами после просмотра т
+ айтла определённой направленности🍓 В программе: D: Охотник на вампиров 
+ Истинная грусть Стимбой Вальпургиева ночь\n\nНикита Босс\, Анастасия Кон
+ оплёва\, Флоппи\n\nTwitch: https://www.twitch.tv/stopgameru\nYouTube: ht
+ tps://www.youtube.com/@StopgameRuOnline/live\nВеб-календарь: https://vik
+ tor-235.github.io/sched-alert-calendars/stopgame/\nStopGame: https://sto
+ pgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 10/c583x325/r0peUSYALEzbFjjOCsOdPA/ec6Fxy4.jpg?1796919978
+END:VEVENT
+BEGIN:VEVENT
 UID:2608@stopgame.sched-alert-bot
 DTSTAMP:20261207T142202Z
 LAST-MODIFIED:20261207T142202Z
