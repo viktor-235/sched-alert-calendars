@@ -3076,9 +3076,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2613@stopgame.sched-alert-bot
-DTSTAMP:20261210T142400Z
-LAST-MODIFIED:20261210T142400Z
-SEQUENCE:2
+DTSTAMP:20261210T193200Z
+LAST-MODIFIED:20261210T193200Z
+SEQUENCE:3
 DTSTART;TZID=Europe/Moscow:20261210T230000
 DTEND;TZID=Europe/Moscow:20261211T010000
 SUMMARY:Dumpster Gang: Крошки еноты обносят хаты [Замес]
@@ -3090,7 +3090,7 @@ DESCRIPTION:Pedro\, Pedro\, Pedro\, Pedro\, Pè Praticamente il meglio di
  pgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 08/c583x325/m65ClbzF0ng8Z_W7NH0t8Q/jHsA0-bQ.jpg?1796912589
+ 08/c583x325/m65ClbzF0ng8Z_W7NH0t8Q/jHsA0-bQ.jpg?1796931068
 END:VEVENT
 BEGIN:VEVENT
 UID:2600@stopgame.sched-alert-bot
