@@ -3131,9 +3131,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/11/
 END:VEVENT
 BEGIN:VEVENT
 UID:2606@stopgame.sched-alert-bot
-DTSTAMP:20261207T142202Z
-LAST-MODIFIED:20261207T142202Z
-SEQUENCE:0
+DTSTAMP:20261211T193100Z
+LAST-MODIFIED:20261211T193100Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261211T230000
 DTEND;TZID=Europe/Moscow:20261212T010000
 SUMMARY:Карновал квестов. Blade Runner (эфир второй)
@@ -3144,7 +3144,7 @@ DESCRIPTION:Рэй Маккой (жёстко) идёт по дождливом�
  topGame: https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 07/c583x325/7Z5l4NkZHKX0OIt1rerjiw/Zsw5_8jK2.jpg?1796642610
+ 07/c583x325/7Z5l4NkZHKX0OIt1rerjiw/Zsw5_8jK2.jpg?1797017409
 END:VEVENT
 BEGIN:VEVENT
 UID:2607@stopgame.sched-alert-bot
