@@ -3094,9 +3094,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2600@stopgame.sched-alert-bot
-DTSTAMP:20261211T003000Z
-LAST-MODIFIED:20261211T003000Z
-SEQUENCE:1
+DTSTAMP:20261211T003500Z
+LAST-MODIFIED:20261211T003500Z
+SEQUENCE:2
 DTSTART;TZID=Europe/Moscow:20261211T033000
 DTEND;TZID=Europe/Moscow:20261211T053000
 SUMMARY:TGA 2026
@@ -3106,6 +3106,8 @@ DESCRIPTION:Джефф Кили снова рассказывает и пока�
  ://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopGame: https
  ://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 11/c583x325/wn8Es0rRmA29Vp97nNEJCg/1Sgsp8n.jpg?1796949189
 END:VEVENT
 BEGIN:VEVENT
 UID:2557@stopgame.sched-alert-bot
@@ -3181,5 +3183,27 @@ URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  12/c583x325/3bB977k7bA_esR-5fk2QBQ/indiana_unmetal_efir_vtoroy_main.jpg?
  1796642780
+END:VEVENT
+BEGIN:VEVENT
+UID:2592@stopgame.sched-alert-bot
+DTSTAMP:20261211T003400Z
+LAST-MODIFIED:20261211T003400Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261213T180000
+DTEND;TZID=Europe/Moscow:20261213T200000
+SUMMARY:НРИ. World of Darkness. [Выпуск #4\, Финал]
+DESCRIPTION:Лас-Вегас никогда не станет руинами\, но пылать он будет. Инк
+ визиция перевела свой взор на оборотня\, которого неудачливые герои отпр
+ авили прямо в город\, а они удачно стоят рядом на расстоянии выстрела. Н
+ а что готов пойти загнанный в угол Зверь\, чтобы спасти свою шкуру? Узна
+ ем в финальной сессии хроники о хранителях Маскарада в городе порока.\n\
+ nДжуби\, Никита Шилин\, Анастасия Коноплёва\n\nTwitch: https://www.twitc
+ h.tv/stopgameru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live
+ \nВеб-календарь: https://viktor-235.github.io/sched-alert-calendars/stop
+ game/\nStopGame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 13/c583x325/lNsi9Ve8t8-ToxUMt2buOg/nri_world_of_darkness_vypusk_4_final_
+ main.jpg?1796949232
 END:VEVENT
 END:VCALENDAR
