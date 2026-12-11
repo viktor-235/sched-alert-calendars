@@ -3147,6 +3147,24 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  07/c583x325/7Z5l4NkZHKX0OIt1rerjiw/Zsw5_8jK2.jpg?1796642610
 END:VEVENT
 BEGIN:VEVENT
+UID:2607@stopgame.sched-alert-bot
+DTSTAMP:20261211T174700Z
+LAST-MODIFIED:20261211T174700Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261212T130000
+DTEND;TZID=Europe/Moscow:20261212T150000
+SUMMARY:Bodycam. Видеорегистратор фрагов [Шутерок под Кофеёк]
+DESCRIPTION:Пушка заряжена\, схема налажена. Камера на теле\, враги на пр
+ ицеле. Кайфуем на «Шутерке»\, сидя с кофе в руке.\n\nМихаил Галкин\, Ден
+ ис Старков\n\nTwitch: https://www.twitch.tv/stopgameru\nYouTube: https:/
+ /www.youtube.com/@StopgameRuOnline/live\nВеб-календарь: https://viktor-2
+ 35.github.io/sched-alert-calendars/stopgame/\nStopGame: https://stopgame
+ .ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 11/c583x325/i1BnEkK8SNnAMncWC7hSeg/Fg0S9wUr.jpg?1797011217
+END:VEVENT
+BEGIN:VEVENT
 UID:2599@stopgame.sched-alert-bot
 DTSTAMP:20261210T162700Z
 LAST-MODIFIED:20261210T162700Z
