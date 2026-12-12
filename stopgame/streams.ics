@@ -3148,11 +3148,11 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2607@stopgame.sched-alert-bot
-DTSTAMP:20261212T130300Z
-LAST-MODIFIED:20261212T130300Z
-SEQUENCE:6
-DTSTART;TZID=Europe/Moscow:20261212T132000
-DTEND;TZID=Europe/Moscow:20261212T152000
+DTSTAMP:20261212T141800Z
+LAST-MODIFIED:20261212T141800Z
+SEQUENCE:7
+DTSTART;TZID=Europe/Moscow:20261212T160300
+DTEND;TZID=Europe/Moscow:20261212T171800
 SUMMARY:Bodycam. Видеорегистратор фрагов [Шутерок под Кофеёк]
 DESCRIPTION:Пушка заряжена\, схема налажена. Камера на теле\, враги на пр
  ицеле. Кайфуем на «Шутерке»\, сидя с кофе в руке.\n\nМихаил Галкин\, Ден
