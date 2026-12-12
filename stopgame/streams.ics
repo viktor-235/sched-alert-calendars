@@ -3203,6 +3203,24 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  1796642780
 END:VEVENT
 BEGIN:VEVENT
+UID:2610@stopgame.sched-alert-bot
+DTSTAMP:20261212T021100Z
+LAST-MODIFIED:20261212T021100Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261213T150000
+DTEND;TZID=Europe/Moscow:20261213T170000
+SUMMARY:ВЕДЬМИН ЛЕС | Стюарт Литтл 2\, Бэйб: Поросёнок в городе [Кинологи
+ ]
+DESCRIPTION:Илья Шарифов\, Максим Солодилов\, Катерина Краснопольская\n\n
+ Twitch: https://www.twitch.tv/stopgameru\nYouTube: https://www.youtube.c
+ om/@StopgameRuOnline/live\nВеб-календарь: https://viktor-235.github.io/s
+ ched-alert-calendars/stopgame/\nStopGame: https://stopgame.ru/live_sched
+ ule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 12/c583x325/LPO5Pn_nOiyrpwV-6znXew/U8NDfsdIr.jpg?1797041448
+END:VEVENT
+BEGIN:VEVENT
 UID:2592@stopgame.sched-alert-bot
 DTSTAMP:20261211T003400Z
 LAST-MODIFIED:20261211T003400Z
