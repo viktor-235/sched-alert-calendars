@@ -3148,9 +3148,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2607@stopgame.sched-alert-bot
-DTSTAMP:20261211T174700Z
-LAST-MODIFIED:20261211T174700Z
-SEQUENCE:0
+DTSTAMP:20261212T093100Z
+LAST-MODIFIED:20261212T093100Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261212T130000
 DTEND;TZID=Europe/Moscow:20261212T150000
 SUMMARY:Bodycam. Видеорегистратор фрагов [Шутерок под Кофеёк]
@@ -3162,7 +3162,7 @@ DESCRIPTION:Пушка заряжена\, схема налажена. Каме�
  .ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 11/c583x325/i1BnEkK8SNnAMncWC7hSeg/Fg0S9wUr.jpg?1797011217
+ 11/c583x325/i1BnEkK8SNnAMncWC7hSeg/Fg0S9wUr.jpg?1797067808
 END:VEVENT
 BEGIN:VEVENT
 UID:2599@stopgame.sched-alert-bot
