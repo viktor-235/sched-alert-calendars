@@ -3186,9 +3186,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2608@stopgame.sched-alert-bot
-DTSTAMP:20261207T142202Z
-LAST-MODIFIED:20261207T142202Z
-SEQUENCE:0
+DTSTAMP:20261212T173200Z
+LAST-MODIFIED:20261212T173200Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261212T210000
 DTEND;TZID=Europe/Moscow:20261212T230000
 SUMMARY:Индиана. UnMetal (эфир второй)
@@ -3200,7 +3200,7 @@ DESCRIPTION:Легендарный оммаж на легендарную Metal 
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  12/c583x325/3bB977k7bA_esR-5fk2QBQ/indiana_unmetal_efir_vtoroy_main.jpg?
- 1796642780
+ 1797096668
 END:VEVENT
 BEGIN:VEVENT
 UID:2610@stopgame.sched-alert-bot
