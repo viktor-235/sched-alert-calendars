@@ -3166,9 +3166,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2599@stopgame.sched-alert-bot
-DTSTAMP:20261210T162700Z
-LAST-MODIFIED:20261210T162700Z
-SEQUENCE:0
+DTSTAMP:20261212T143100Z
+LAST-MODIFIED:20261212T143100Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261212T180000
 DTEND;TZID=Europe/Moscow:20261212T200000
 SUMMARY:Анимологи: Три блюда и десерт 🍒
@@ -3182,7 +3182,7 @@ DESCRIPTION:Трио любителей японской анимации обс
  pgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 10/c583x325/r0peUSYALEzbFjjOCsOdPA/ec6Fxy4.jpg?1796919978
+ 10/c583x325/r0peUSYALEzbFjjOCsOdPA/ec6Fxy4.jpg?1797085809
 END:VEVENT
 BEGIN:VEVENT
 UID:2608@stopgame.sched-alert-bot
