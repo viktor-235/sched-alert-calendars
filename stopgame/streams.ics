@@ -3271,6 +3271,26 @@ DESCRIPTION:Даём ответы на вопросы\, которые никт�
 URL:https://www.twitch.tv/stopgameru
 END:VEVENT
 BEGIN:VEVENT
+UID:2616@stopgame.sched-alert-bot
+DTSTAMP:20261214T124800Z
+LAST-MODIFIED:20261214T124800Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261217T180000
+DTEND;TZID=Europe/Moscow:20261217T200000
+SUMMARY:100 смертей. The First Berserker: Khazan [Заход#5]
+DESCRIPTION:Играем в игру пока счетчик смертей не дойдет до 100. Если сче
+ тчик дошел до 100\, а игра не пройдена - офаем с позором. За донаты вы м
+ ожете установить нам временные челленджи и повлиять на количество смерте
+ й. Все правила и игры на https://stopgame.ru/100lives\n\nАнастасия Коноп
+ лёва\, Александр Вилисов\n\nTwitch: https://www.twitch.tv/stopgameru\nYo
+ uTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календарь: ht
+ tps://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopGame: ht
+ tps://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 14/c583x325/arKTb7YbPHWJNWEi1Zt5wg/EBlRUn8.jpg?1797252429
+END:VEVENT
+BEGIN:VEVENT
 UID:2617@stopgame.sched-alert-bot
 DTSTAMP:20261214T114200Z
 LAST-MODIFIED:20261214T114200Z
