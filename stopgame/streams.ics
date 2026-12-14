@@ -3222,11 +3222,11 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2611@stopgame.sched-alert-bot
-DTSTAMP:20261214T120400Z
-LAST-MODIFIED:20261214T120400Z
-SEQUENCE:3
-DTSTART;TZID=Europe/Moscow:20261214T150000
-DTEND;TZID=Europe/Moscow:20261214T170000
+DTSTAMP:20261214T143000Z
+LAST-MODIFIED:20261214T143000Z
+SEQUENCE:4
+DTSTART;TZID=Europe/Moscow:20261214T150400
+DTEND;TZID=Europe/Moscow:20261214T173000
 SUMMARY:Guild Wars 2: Киберпанк 1335 [ММОрафон]
 DESCRIPTION:Добро пожаловать в Нью-Кайненг. Город полный энергии\, огней 
  и неона. Только вот\, кажется\, что-то в этом городе пошло не так…\n\nИл
