@@ -3257,6 +3257,24 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  13/c583x325/uqxPtQbjf9ylFDjIzPC-lQ/LL924cCX4.jpg?1797326897
 END:VEVENT
 BEGIN:VEVENT
+UID:2625@stopgame.sched-alert-bot
+DTSTAMP:20261215T181500Z
+LAST-MODIFIED:20261215T181500Z
+SEQUENCE:1
+DTSTART;TZID=Europe/Moscow:20261215T190800
+DTEND;TZID=Europe/Moscow:20261215T211500
+SUMMARY:Dumpster Gang: Помойная братва [Замес]
+DESCRIPTION:Грабители-рецидивисты снова выходят на дело!\n\nVOKSHO4KA\, m
+ ixam0\n\nTwitch: https://www.twitch.tv/stopgameru\nYouTube: https://www.
+ youtube.com/@StopgameRuOnline/live\nВеб-календарь: https://viktor-235.gi
+ thub.io/sched-alert-calendars/stopgame/\nStopGame: https://stopgame.ru/l
+ ive_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 15/c583x325/pDkk_Ti8yNT95NYNeOcQ_w/dumpster_gang_pomoynaya_bratva_zames_
+ main.jpg?1797350855
+END:VEVENT
+BEGIN:VEVENT
 UID:2615@stopgame.sched-alert-bot
 DTSTAMP:20261213T214100Z
 LAST-MODIFIED:20261213T214100Z
