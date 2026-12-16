@@ -3275,25 +3275,6 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  main.jpg?1797350855
 END:VEVENT
 BEGIN:VEVENT
-UID:2614@stopgame.sched-alert-bot
-DTSTAMP:20261216T110200Z
-LAST-MODIFIED:20261216T110200Z
-SEQUENCE:1
-DTSTART;TZID=Europe/Moscow:20261216T143000
-DTEND;TZID=Europe/Moscow:20261216T163000
-SUMMARY:Party for Two. Baldur's Gate 3 [Стрим #19]
-DESCRIPTION:Впереди — последняя локация второго акта. Отсутствие еды\, гл
- упые компаньоны\, ваши модификаторы сложности… что может пойти не так?..
- \n\nДжуби\, Анастасия Коноплёва\n\nTwitch: https://www.twitch.tv/stopgam
- eru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календ
- арь: https://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopG
- ame: https://stopgame.ru/live_schedule
-URL:https://www.twitch.tv/stopgameru
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 16/c583x325/lez-nYNpT6TBX3O50eV21w/party_for_two_baldurs_gate_3_strim_19
- _main.jpg?1797418893
-END:VEVENT
-BEGIN:VEVENT
 UID:2615@stopgame.sched-alert-bot
 DTSTAMP:20261213T214100Z
 LAST-MODIFIED:20261213T214100Z
