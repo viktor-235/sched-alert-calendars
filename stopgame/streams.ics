@@ -3276,9 +3276,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2614@stopgame.sched-alert-bot
-DTSTAMP:20261215T205800Z
-LAST-MODIFIED:20261215T205800Z
-SEQUENCE:0
+DTSTAMP:20261216T110200Z
+LAST-MODIFIED:20261216T110200Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261216T143000
 DTEND;TZID=Europe/Moscow:20261216T163000
 SUMMARY:Party for Two. Baldur's Gate 3 [Стрим #19]
@@ -3291,7 +3291,7 @@ DESCRIPTION:Впереди — последняя локация второго 
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  16/c583x325/lez-nYNpT6TBX3O50eV21w/party_for_two_baldurs_gate_3_strim_19
- _main.jpg?1797368234
+ _main.jpg?1797418893
 END:VEVENT
 BEGIN:VEVENT
 UID:2615@stopgame.sched-alert-bot
