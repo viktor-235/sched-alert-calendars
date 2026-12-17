@@ -3368,6 +3368,24 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  emake_rusyaich_vernulsya_main.jpg?1797485978
 END:VEVENT
 BEGIN:VEVENT
+UID:2620@stopgame.sched-alert-bot
+DTSTAMP:20261217T114400Z
+LAST-MODIFIED:20261217T114400Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261219T210000
+DTEND;TZID=Europe/Moscow:20261219T230000
+SUMMARY:Индиана. Order of the Sinking Star
+DESCRIPTION:Надо двигать ящики 500 часов\, понимаете?\n\nДмитрий Карнов\,
+  Андрей Маковеев\n\nTwitch: https://www.twitch.tv/stopgameru\nYouTube: h
+ ttps://www.youtube.com/@StopgameRuOnline/live\nВеб-календарь: https://vi
+ ktor-235.github.io/sched-alert-calendars/stopgame/\nStopGame: https://st
+ opgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 19/c583x325/SKwaM1aI43hsY9qg8fRcYQ/indiana_order_of_the_sinking_star_mai
+ n_1797507761.jpg?1797507805
+END:VEVENT
+BEGIN:VEVENT
 UID:2592@stopgame.sched-alert-bot
 DTSTAMP:20261212T211900Z
 LAST-MODIFIED:20261212T211900Z
