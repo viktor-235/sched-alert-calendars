@@ -3334,9 +3334,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2618@stopgame.sched-alert-bot
-DTSTAMP:20261217T113800Z
-LAST-MODIFIED:20261217T113800Z
-SEQUENCE:0
+DTSTAMP:20261218T193200Z
+LAST-MODIFIED:20261218T193200Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261218T230000
 DTEND;TZID=Europe/Moscow:20261219T010000
 SUMMARY:Карновал квестов. Blade Runner (эфир третий)
@@ -3347,7 +3347,7 @@ DESCRIPTION:Огонь\, который горит в два раза ярче\,
  tps://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 17/c583x325/LWIiek7iDoqSCxjQray3Bg/9EJoanz.jpg?1797507457
+ 17/c583x325/LWIiek7iDoqSCxjQray3Bg/9EJoanz.jpg?1797622268
 END:VEVENT
 BEGIN:VEVENT
 UID:2619@stopgame.sched-alert-bot
