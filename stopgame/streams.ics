@@ -3404,26 +3404,4 @@ URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  18/c583x325/CbpTLKBs0zPUASOngY8KvQ/5bzAakAn.jpg?1797681605
 END:VEVENT
-BEGIN:VEVENT
-UID:2592@stopgame.sched-alert-bot
-DTSTAMP:20261212T211900Z
-LAST-MODIFIED:20261212T211900Z
-SEQUENCE:1
-DTSTART;TZID=Europe/Moscow:20261220T180000
-DTEND;TZID=Europe/Moscow:20261220T200000
-SUMMARY:НРИ. World of Darkness. [Выпуск #4\, Финал]
-DESCRIPTION:Лас-Вегас никогда не станет руинами\, но пылать он будет. Инк
- визиция перевела свой взор на оборотня\, которого неудачливые герои отпр
- авили прямо в город\, а они удачно стоят рядом на расстоянии выстрела. Н
- а что готов пойти загнанный в угол Зверь\, чтобы спасти свою шкуру? Узна
- ем в финальной сессии хроники о хранителях Маскарада в городе порока.\n\
- nДжуби\, Никита Шилин\, Анастасия Коноплёва\n\nTwitch: https://www.twitc
- h.tv/stopgameru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live
- \nВеб-календарь: https://viktor-235.github.io/sched-alert-calendars/stop
- game/\nStopGame: https://stopgame.ru/live_schedule
-URL:https://www.twitch.tv/stopgameru
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 13/c583x325/lNsi9Ve8t8-ToxUMt2buOg/nri_world_of_darkness_vypusk_4_final_
- main.jpg?1797110303
-END:VEVENT
 END:VCALENDAR
