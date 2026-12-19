@@ -3369,11 +3369,11 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2620@stopgame.sched-alert-bot
-DTSTAMP:20261219T180400Z
-LAST-MODIFIED:20261219T180400Z
-SEQUENCE:3
-DTSTART;TZID=Europe/Moscow:20261219T210000
-DTEND;TZID=Europe/Moscow:20261219T230000
+DTSTAMP:20261219T221900Z
+LAST-MODIFIED:20261219T221900Z
+SEQUENCE:4
+DTSTART;TZID=Europe/Moscow:20261219T210400
+DTEND;TZID=Europe/Moscow:20261220T011900
 SUMMARY:Индиана. Order of the Sinking Star
 DESCRIPTION:Надо двигать ящики 500 часов\, понимаете?\n\nДмитрий Карнов\,
   Андрей Маковеев\n\nTwitch: https://www.twitch.tv/stopgameru\nYouTube: h
