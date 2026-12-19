@@ -3351,11 +3351,11 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2629@stopgame.sched-alert-bot
-DTSTAMP:20261219T150000Z
-LAST-MODIFIED:20261219T150000Z
-SEQUENCE:3
+DTSTAMP:20261219T174900Z
+LAST-MODIFIED:20261219T174900Z
+SEQUENCE:4
 DTSTART;TZID=Europe/Moscow:20261219T180000
-DTEND;TZID=Europe/Moscow:20261219T200000
+DTEND;TZID=Europe/Moscow:20261219T204900
 SUMMARY:The Legend of Zelda: Ocarina of Time Remake. Русяич вернулся!
 DESCRIPTION:Играем в ремейк Окарины\, трындим за жизнь\, отвечаем на вопр
  осы!\n\nВасилий Русяев\, Иван Лоев\, Алексей Ермолаев\n\nTwitch: https:/
