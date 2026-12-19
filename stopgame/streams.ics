@@ -3351,9 +3351,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2629@stopgame.sched-alert-bot
-DTSTAMP:20261217T054000Z
-LAST-MODIFIED:20261217T054000Z
-SEQUENCE:0
+DTSTAMP:20261219T143200Z
+LAST-MODIFIED:20261219T143200Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261219T180000
 DTEND;TZID=Europe/Moscow:20261219T200000
 SUMMARY:The Legend of Zelda: Ocarina of Time Remake. Русяич вернулся!
@@ -3365,7 +3365,7 @@ DESCRIPTION:Играем в ремейк Окарины\, трындим за ж
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  19/c583x325/2ykUtiR7GbpK1wg6__61_Q/the_legend_of_zelda_ocarina_of_time_r
- emake_rusyaich_vernulsya_main.jpg?1797485978
+ emake_rusyaich_vernulsya_main.jpg?1797690668
 END:VEVENT
 BEGIN:VEVENT
 UID:2620@stopgame.sched-alert-bot
