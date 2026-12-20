@@ -3421,4 +3421,22 @@ URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  20/c583x325/5QXZeFFKQiTke2Q8vJTQkg/Dc7gj7xOG.jpg?1797766268
 END:VEVENT
+BEGIN:VEVENT
+UID:2636@stopgame.sched-alert-bot
+DTSTAMP:20261220T130700Z
+LAST-MODIFIED:20261220T130700Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261221T180000
+DTEND;TZID=Europe/Moscow:20261221T200000
+SUMMARY:Олимпиада StopGame 2026. Фехтуем на церемонии открытия!
+DESCRIPTION:Церемония открытия Олимпиады StopGame 2026! Рассказываем\, чт
+ о это вообще такое будет\, кто и с кем будет соревноваться и как это буд
+ ет работать. Ну и начинаем соревноваться! Запускаем неделю напряжённых з
+ амесов соревнованиями в двух сетрифицированно-олимпийских дисциплинах: т
+ аскание разноцветных флагов и фехтование.\n\nРедакция\n\nTwitch: https:/
+ /www.twitch.tv/stopgameru\nYouTube: https://www.youtube.com/@StopgameRuO
+ nline/live\nВеб-календарь: https://viktor-235.github.io/sched-alert-cale
+ ndars/stopgame/\nStopGame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+END:VEVENT
 END:VCALENDAR
