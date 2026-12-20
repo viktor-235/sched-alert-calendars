@@ -3404,4 +3404,21 @@ URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  18/c583x325/CbpTLKBs0zPUASOngY8KvQ/5bzAakAn.jpg?1797758763
 END:VEVENT
+BEGIN:VEVENT
+UID:2622@stopgame.sched-alert-bot
+DTSTAMP:20261220T095300Z
+LAST-MODIFIED:20261220T095300Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261220T150000
+DTEND;TZID=Europe/Moscow:20261220T170000
+SUMMARY:ГЛИНОЛИКИЙ\, ЧЕЛОВЕК С МЕШКОМ | Злой дух Ямбуя\, Призрак и тьма [
+ Кинологи]
+DESCRIPTION:Илья Шарифов\, Катерина Краснопольская\n\nTwitch: https://www
+ .twitch.tv/stopgameru\nYouTube: https://www.youtube.com/@StopgameRuOnlin
+ e/live\nВеб-календарь: https://viktor-235.github.io/sched-alert-calendar
+ s/stopgame/\nStopGame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 20/c583x325/5QXZeFFKQiTke2Q8vJTQkg/Dc7gj7xOG.jpg?1797760339
+END:VEVENT
 END:VCALENDAR
