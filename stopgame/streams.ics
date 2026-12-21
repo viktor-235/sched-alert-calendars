@@ -3423,11 +3423,11 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2636@stopgame.sched-alert-bot
-DTSTAMP:20261221T150000Z
-LAST-MODIFIED:20261221T150000Z
-SEQUENCE:6
-DTSTART;TZID=Europe/Moscow:20261221T180000
-DTEND;TZID=Europe/Moscow:20261221T200000
+DTSTAMP:20261221T151100Z
+LAST-MODIFIED:20261221T151100Z
+SEQUENCE:10
+DTSTART;TZID=Europe/Moscow:20261221T180900
+DTEND;TZID=Europe/Moscow:20261221T181100
 SUMMARY:Олимпиада StopGame. Фехтуем на церемонии открытия!
 DESCRIPTION:Церемония открытия Олимпиады StopGame 2026! Рассказываем\, чт
  о это вообще такое будет\, кто и с кем будет соревноваться и как это буд
