@@ -3423,11 +3423,11 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2624@stopgame.sched-alert-bot
-DTSTAMP:20261221T120000Z
-LAST-MODIFIED:20261221T120000Z
-SEQUENCE:2
+DTSTAMP:20261221T121800Z
+LAST-MODIFIED:20261221T121800Z
+SEQUENCE:3
 DTSTART;TZID=Europe/Moscow:20261221T150000
-DTEND;TZID=Europe/Moscow:20261221T170000
+DTEND;TZID=Europe/Moscow:20261221T151800
 SUMMARY:Guild Wars 2: Тёмный лес [ММОрафон]
 DESCRIPTION:В веками закрытой от мира империи Канта издревле живёт прарод
  ительница всех древних драконов Су-Вон — источник всей магии мира Тирии.
