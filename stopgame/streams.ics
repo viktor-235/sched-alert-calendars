@@ -3423,9 +3423,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2624@stopgame.sched-alert-bot
-DTSTAMP:20261220T182600Z
-LAST-MODIFIED:20261220T182600Z
-SEQUENCE:0
+DTSTAMP:20261221T113100Z
+LAST-MODIFIED:20261221T113100Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261221T150000
 DTEND;TZID=Europe/Moscow:20261221T170000
 SUMMARY:Guild Wars 2: Тёмный лес [ММОрафон]
@@ -3442,7 +3442,7 @@ DESCRIPTION:В веками закрытой от мира империи Кан
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  21/c583x325/_IRHVxKEzDfV8xoa67tipQ/guild_wars_2_pauk_v_pautine_mmorafon_
- main.jpg?1797791131
+ main.jpg?1797852609
 END:VEVENT
 BEGIN:VEVENT
 UID:2636@stopgame.sched-alert-bot
