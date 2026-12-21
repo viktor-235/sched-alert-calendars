@@ -3423,9 +3423,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2636@stopgame.sched-alert-bot
-DTSTAMP:20261221T103600Z
-LAST-MODIFIED:20261221T103600Z
-SEQUENCE:4
+DTSTAMP:20261221T143100Z
+LAST-MODIFIED:20261221T143100Z
+SEQUENCE:5
 DTSTART;TZID=Europe/Moscow:20261221T180000
 DTEND;TZID=Europe/Moscow:20261221T200000
 SUMMARY:Олимпиада StopGame. Фехтуем на церемонии открытия!
@@ -3439,7 +3439,7 @@ DESCRIPTION:Церемония открытия Олимпиады StopGame 2026
  ndars/stopgame/\nStopGame: https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 21/c583x325/3AIduq9WZnS0C5q0rhJs4A/ZQtxT7k8.jpg?1797849339
+ 21/c583x325/3AIduq9WZnS0C5q0rhJs4A/ZQtxT7k8.jpg?1797863408
 END:VEVENT
 BEGIN:VEVENT
 UID:2624@stopgame.sched-alert-bot
