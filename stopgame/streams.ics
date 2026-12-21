@@ -3482,18 +3482,18 @@ URL:https://www.twitch.tv/stopgameru
 END:VEVENT
 BEGIN:VEVENT
 UID:2638@stopgame.sched-alert-bot
-DTSTAMP:20261220T131400Z
-LAST-MODIFIED:20261220T131400Z
-SEQUENCE:0
+DTSTAMP:20261221T062200Z
+LAST-MODIFIED:20261221T062200Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261223T180000
 DTEND;TZID=Europe/Moscow:20261223T200000
 SUMMARY:Олимпиада StopGame. Футбол и ***ба на выбывание
 DESCRIPTION:Третий день олимпиадных соревнований мы проведём погружённые 
- глубоко в Doom’ы. А потом будем драться в шахматах\, как угорелые!\n\nРе
- дакция\n\nTwitch: https://www.twitch.tv/stopgameru\nYouTube: https://www
- .youtube.com/@StopgameRuOnline/live\nВеб-календарь: https://viktor-235.g
- ithub.io/sched-alert-calendars/stopgame/\nStopGame: https://stopgame.ru/
- live_schedule
+ глубоко в Doom’ы. А потом будем вымещать злость на шарообразном предмете
+ \, как угорелые!\n\nРедакция\n\nTwitch: https://www.twitch.tv/stopgameru
+ \nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календарь
+ : https://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopGame
+ : https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 END:VEVENT
 END:VCALENDAR
