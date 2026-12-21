@@ -3466,9 +3466,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2637@stopgame.sched-alert-bot
-DTSTAMP:20261220T131101Z
-LAST-MODIFIED:20261220T131101Z
-SEQUENCE:1
+DTSTAMP:20261221T114100Z
+LAST-MODIFIED:20261221T114100Z
+SEQUENCE:2
 DTSTART;TZID=Europe/Moscow:20261222T180000
 DTEND;TZID=Europe/Moscow:20261222T200000
 SUMMARY:Олимпиада StopGame. Спортивное дезориентирование и шахматы
@@ -3479,6 +3479,8 @@ DESCRIPTION:Второй день Олимпиады снова будет по�
   https://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopGame:
   https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 21/c583x325/QBp3YxHWr11la-alLtW2AA/2GWHrveIs.jpg?1797853226
 END:VEVENT
 BEGIN:VEVENT
 UID:2638@stopgame.sched-alert-bot
