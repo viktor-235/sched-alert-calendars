@@ -3422,6 +3422,28 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  20/c583x325/5QXZeFFKQiTke2Q8vJTQkg/Dc7gj7xOG.jpg?1797766268
 END:VEVENT
 BEGIN:VEVENT
+UID:2624@stopgame.sched-alert-bot
+DTSTAMP:20261222T120000Z
+LAST-MODIFIED:20261222T120000Z
+SEQUENCE:5
+DTSTART;TZID=Europe/Moscow:20261221T150000
+DTEND;TZID=Europe/Moscow:20261221T151800
+SUMMARY:Guild Wars 2: Тёмный лес [ММОрафон]
+DESCRIPTION:В веками закрытой от мира империи Канта издревле живёт прарод
+ ительница всех древних драконов Су-Вон — источник всей магии мира Тирии.
+  Недавно она вырвалась на свободу\, и теперь её пожирает Пустота\, а еди
+ нственный прибор\, способный избавить её от этой тьмы\, похитила её «осв
+ ободительница»\, асура Анкка. Нам предстоит пройти через леса Эховальда\
+ , отыскать похитительницу и вернуть прибор\, пока Пустота не расползлась
+  по всему миру.\n\nИлья Шарифов\, Алексей Ермолаев\n\nTwitch: https://ww
+ w.twitch.tv/stopgameru\nYouTube: https://www.youtube.com/@StopgameRuOnli
+ ne/live\nВеб-календарь: https://viktor-235.github.io/sched-alert-calenda
+ rs/stopgame/\nStopGame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 22/c583x325/4GkQnPvQcW5RbthiclgWLw/guild_wars_2_main.jpg?1797855908
+END:VEVENT
+BEGIN:VEVENT
 UID:2636@stopgame.sched-alert-bot
 DTSTAMP:20261221T183300Z
 LAST-MODIFIED:20261221T183300Z
@@ -3440,28 +3462,6 @@ DESCRIPTION:Церемония открытия Олимпиады StopGame 2026
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  21/c583x325/3AIduq9WZnS0C5q0rhJs4A/ZQtxT7k8.jpg?1797863408
-END:VEVENT
-BEGIN:VEVENT
-UID:2624@stopgame.sched-alert-bot
-DTSTAMP:20261221T122600Z
-LAST-MODIFIED:20261221T122600Z
-SEQUENCE:4
-DTSTART;TZID=Europe/Moscow:20261222T150000
-DTEND;TZID=Europe/Moscow:20261222T170000
-SUMMARY:Guild Wars 2: Тёмный лес [ММОрафон]
-DESCRIPTION:В веками закрытой от мира империи Канта издревле живёт прарод
- ительница всех древних драконов Су-Вон — источник всей магии мира Тирии.
-  Недавно она вырвалась на свободу\, и теперь её пожирает Пустота\, а еди
- нственный прибор\, способный избавить её от этой тьмы\, похитила её «осв
- ободительница»\, асура Анкка. Нам предстоит пройти через леса Эховальда\
- , отыскать похитительницу и вернуть прибор\, пока Пустота не расползлась
-  по всему миру.\n\nИлья Шарифов\, Алексей Ермолаев\n\nTwitch: https://ww
- w.twitch.tv/stopgameru\nYouTube: https://www.youtube.com/@StopgameRuOnli
- ne/live\nВеб-календарь: https://viktor-235.github.io/sched-alert-calenda
- rs/stopgame/\nStopGame: https://stopgame.ru/live_schedule
-URL:https://www.twitch.tv/stopgameru
-IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 22/c583x325/4GkQnPvQcW5RbthiclgWLw/guild_wars_2_main.jpg?1797855908
 END:VEVENT
 BEGIN:VEVENT
 UID:2637@stopgame.sched-alert-bot
