@@ -3519,6 +3519,26 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  23/c583x325/4KYuQ9WfjR197MM6v75xew/IVPnl6c.jpg?1798014617
 END:VEVENT
 BEGIN:VEVENT
+UID:2640@stopgame.sched-alert-bot
+DTSTAMP:20261223T083200Z
+LAST-MODIFIED:20261223T083200Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261225T180000
+DTEND;TZID=Europe/Moscow:20261225T200000
+SUMMARY:Олимпиада StopGame. Герои не спелунькают
+DESCRIPTION:В пятницу вечером редакция StopGame вместо того\, чтобы рассл
+ абляться в рамках Олимпиады посетит солнечный футуризм Overwatch\, чтобы
+  проверить командность своего духа\, и мрачный подземизм Spelunky 2 с её
+  вздорно-рандомным характером. Казалось бы\, при чём здесь орехи?..\n\nР
+ едакция\n\nTwitch: https://www.twitch.tv/stopgameru\nYouTube: https://ww
+ w.youtube.com/@StopgameRuOnline/live\nВеб-календарь: https://viktor-235.
+ github.io/sched-alert-calendars/stopgame/\nStopGame: https://stopgame.ru
+ /live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 23/c583x325/mZNitQqsZ77HgTw4It8L6Q/hdCbRprPR.jpg?1798014700
+END:VEVENT
+BEGIN:VEVENT
 UID:2632@stopgame.sched-alert-bot
 DTSTAMP:20261221T123200Z
 LAST-MODIFIED:20261221T123200Z
@@ -3533,5 +3553,24 @@ DESCRIPTION:Заканчиваем год\, заканчиваем игру.\n\n
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  21/c583x325/_829BU0u754C_zDX86zeJA/1GLjDYpl.jpg?1797856299
+END:VEVENT
+BEGIN:VEVENT
+UID:2643@stopgame.sched-alert-bot
+DTSTAMP:20261223T084000Z
+LAST-MODIFIED:20261223T084000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261226T180000
+DTEND;TZID=Europe/Moscow:20261226T200000
+SUMMARY:Олимпиада StopGame. Игровой Geoguessr и черви-адаптанты
+DESCRIPTION:Накануне финала Олимпиады StopGame наш дружный коллектив отпр
+ авится рыть землю\, чтобы найти Адаптивный кубок в Worms WMD\, а после э
+ того станет задаваться вопросом «Где мы?»\, разглядывая игровые панорамы
+ .\n\nРедакция\n\nTwitch: https://www.twitch.tv/stopgameru\nYouTube: http
+ s://www.youtube.com/@StopgameRuOnline/live\nВеб-календарь: https://vikto
+ r-235.github.io/sched-alert-calendars/stopgame/\nStopGame: https://stopg
+ ame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 23/c583x325/euyvMP_UYtWkpaCVOhJpSg/4W4hVE6.jpg?1798015172
 END:VEVENT
 END:VCALENDAR
