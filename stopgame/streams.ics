@@ -3483,12 +3483,12 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2638@stopgame.sched-alert-bot
-DTSTAMP:20261221T140400Z
-LAST-MODIFIED:20261221T140400Z
-SEQUENCE:2
+DTSTAMP:20261223T090800Z
+LAST-MODIFIED:20261223T090800Z
+SEQUENCE:3
 DTSTART;TZID=Europe/Moscow:20261223T180000
 DTEND;TZID=Europe/Moscow:20261223T200000
-SUMMARY:Олимпиада StopGame. Футбол и ***ба на выбывание
+SUMMARY:[Олимпиада StopGame: День 3] Футбол и ***ба на выбывание
 DESCRIPTION:Третий день олимпиадных соревнований мы проведём погружённые 
  глубоко в Doom’ы. А потом будем вымещать злость на шарообразном предмете
  \, как угорелые!\n\nРедакция\n\nTwitch: https://www.twitch.tv/stopgameru
@@ -3497,16 +3497,16 @@ DESCRIPTION:Третий день олимпиадных соревновани�
  : https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 21/c583x325/OjW7qW6eomWUDaDdBsQCsg/Oaaa0qy.jpg?1797861782
+ 21/c583x325/OjW7qW6eomWUDaDdBsQCsg/Oaaa0qy.jpg?1798016867
 END:VEVENT
 BEGIN:VEVENT
 UID:2639@stopgame.sched-alert-bot
-DTSTAMP:20261223T083100Z
-LAST-MODIFIED:20261223T083100Z
-SEQUENCE:0
+DTSTAMP:20261223T090900Z
+LAST-MODIFIED:20261223T090900Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261224T180000
 DTEND;TZID=Europe/Moscow:20261224T200000
-SUMMARY:Олимпиада StopGame. Тетрис и рай викингов
+SUMMARY:[Олимпиада StopGame: День 4] Тетрис и рай викингов
 DESCRIPTION:Четвёртый день Олимпиады StopGame заполнят две диаметрально-р
  азные дисциплины: начнём с медитативного Тетриса\, а потом отправимся в 
  Вальхейм смывать пот на трассе\, полной препятствий и опасностей!\n\nРед
@@ -3516,16 +3516,16 @@ DESCRIPTION:Четвёртый день Олимпиады StopGame заполн
  ive_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 23/c583x325/4KYuQ9WfjR197MM6v75xew/IVPnl6c.jpg?1798014617
+ 23/c583x325/4KYuQ9WfjR197MM6v75xew/IVPnl6c.jpg?1798016895
 END:VEVENT
 BEGIN:VEVENT
 UID:2640@stopgame.sched-alert-bot
-DTSTAMP:20261223T083200Z
-LAST-MODIFIED:20261223T083200Z
-SEQUENCE:0
+DTSTAMP:20261223T090901Z
+LAST-MODIFIED:20261223T090901Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261225T180000
 DTEND;TZID=Europe/Moscow:20261225T200000
-SUMMARY:Олимпиада StopGame. Герои не спелунькают
+SUMMARY:[Олимпиада StopGame: День 5] Герои не спелунькают
 DESCRIPTION:В пятницу вечером редакция StopGame вместо того\, чтобы рассл
  абляться в рамках Олимпиады посетит солнечный футуризм Overwatch\, чтобы
   проверить командность своего духа\, и мрачный подземизм Spelunky 2 с её
@@ -3536,7 +3536,7 @@ DESCRIPTION:В пятницу вечером редакция StopGame вмес�
  /live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 23/c583x325/mZNitQqsZ77HgTw4It8L6Q/hdCbRprPR.jpg?1798014700
+ 23/c583x325/mZNitQqsZ77HgTw4It8L6Q/hdCbRprPR.jpg?1798016905
 END:VEVENT
 BEGIN:VEVENT
 UID:2632@stopgame.sched-alert-bot
@@ -3556,12 +3556,12 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2643@stopgame.sched-alert-bot
-DTSTAMP:20261223T084000Z
-LAST-MODIFIED:20261223T084000Z
-SEQUENCE:0
+DTSTAMP:20261223T090901Z
+LAST-MODIFIED:20261223T090901Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261226T180000
 DTEND;TZID=Europe/Moscow:20261226T200000
-SUMMARY:Олимпиада StopGame. Игровой Geoguessr и черви-адаптанты
+SUMMARY:[Олимпиада StopGame: День 6] Игровой Geoguessr и черви-адаптанты
 DESCRIPTION:Накануне финала Олимпиады StopGame наш дружный коллектив отпр
  авится рыть землю\, чтобы найти Адаптивный кубок в Worms WMD\, а после э
  того станет задаваться вопросом «Где мы?»\, разглядывая игровые панорамы
@@ -3571,17 +3571,17 @@ DESCRIPTION:Накануне финала Олимпиады StopGame наш д�
  ame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 23/c583x325/euyvMP_UYtWkpaCVOhJpSg/4W4hVE6.jpg?1798015172
+ 23/c583x325/euyvMP_UYtWkpaCVOhJpSg/4W4hVE6.jpg?1798016917
 END:VEVENT
 BEGIN:VEVENT
 UID:2644@stopgame.sched-alert-bot
-DTSTAMP:20261223T090500Z
-LAST-MODIFIED:20261223T090500Z
-SEQUENCE:0
+DTSTAMP:20261223T090902Z
+LAST-MODIFIED:20261223T090902Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261227T180000
 DTEND;TZID=Europe/Moscow:20261227T200000
-SUMMARY:Финал Олимпиады StopGame. Мультивселенский мордобой и спидран-эст
- афета
+SUMMARY:[Олимпиада StopGame: Финал] Мультивселенский мордобой и спидран-э
+ стафета
 DESCRIPTION:И вот он — финал Олимпиады StopGame! Открывать последний день
   будет настоящий мультивселенский турнир в Injustice 2\, после чего всё 
  продолжит ураганная спидран-эстафета! Останется только воздать почести и
@@ -3591,6 +3591,6 @@ DESCRIPTION:И вот он — финал Олимпиады StopGame! Откр�
  ame: https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 23/c583x325/X1-t9xN1krRji-2xUFTBxw/uBURuYm.jpg?1798016691
+ 23/c583x325/X1-t9xN1krRji-2xUFTBxw/uBURuYm.jpg?1798016930
 END:VEVENT
 END:VCALENDAR
