@@ -3573,4 +3573,24 @@ URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  23/c583x325/euyvMP_UYtWkpaCVOhJpSg/4W4hVE6.jpg?1798015172
 END:VEVENT
+BEGIN:VEVENT
+UID:2644@stopgame.sched-alert-bot
+DTSTAMP:20261223T090500Z
+LAST-MODIFIED:20261223T090500Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261227T180000
+DTEND;TZID=Europe/Moscow:20261227T200000
+SUMMARY:Финал Олимпиады StopGame. Мультивселенский мордобой и спидран-эст
+ афета
+DESCRIPTION:И вот он — финал Олимпиады StopGame! Открывать последний день
+  будет настоящий мультивселенский турнир в Injustice 2\, после чего всё 
+ продолжит ураганная спидран-эстафета! Останется только воздать почести и
+  хвалы победителям.\n\nРедакция\n\nTwitch: https://www.twitch.tv/stopgam
+ eru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календ
+ арь: https://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopG
+ ame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 23/c583x325/X1-t9xN1krRji-2xUFTBxw/uBURuYm.jpg?1798016691
+END:VEVENT
 END:VCALENDAR
