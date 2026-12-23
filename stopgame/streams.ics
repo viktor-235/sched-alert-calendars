@@ -3500,6 +3500,25 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  21/c583x325/OjW7qW6eomWUDaDdBsQCsg/Oaaa0qy.jpg?1797861782
 END:VEVENT
 BEGIN:VEVENT
+UID:2639@stopgame.sched-alert-bot
+DTSTAMP:20261223T083100Z
+LAST-MODIFIED:20261223T083100Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261224T180000
+DTEND;TZID=Europe/Moscow:20261224T200000
+SUMMARY:Олимпиада StopGame. Тетрис и рай викингов
+DESCRIPTION:Четвёртый день Олимпиады StopGame заполнят две диаметрально-р
+ азные дисциплины: начнём с медитативного Тетриса\, а потом отправимся в 
+ Вальхейм смывать пот на трассе\, полной препятствий и опасностей!\n\nРед
+ акция\n\nTwitch: https://www.twitch.tv/stopgameru\nYouTube: https://www.
+ youtube.com/@StopgameRuOnline/live\nВеб-календарь: https://viktor-235.gi
+ thub.io/sched-alert-calendars/stopgame/\nStopGame: https://stopgame.ru/l
+ ive_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 23/c583x325/4KYuQ9WfjR197MM6v75xew/IVPnl6c.jpg?1798014617
+END:VEVENT
+BEGIN:VEVENT
 UID:2632@stopgame.sched-alert-bot
 DTSTAMP:20261221T123200Z
 LAST-MODIFIED:20261221T123200Z
