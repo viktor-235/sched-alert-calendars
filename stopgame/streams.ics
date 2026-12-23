@@ -3483,9 +3483,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2638@stopgame.sched-alert-bot
-DTSTAMP:20261223T150000Z
-LAST-MODIFIED:20261223T150000Z
-SEQUENCE:5
+DTSTAMP:20261223T150100Z
+LAST-MODIFIED:20261223T150100Z
+SEQUENCE:6
 DTSTART;TZID=Europe/Moscow:20261223T180000
 DTEND;TZID=Europe/Moscow:20261223T200000
 SUMMARY:[Олимпиада StopGame: День 3] Футбол и ***ба на выбывание
@@ -3572,6 +3572,21 @@ DESCRIPTION:Накануне финала Олимпиады StopGame наш д�
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  23/c583x325/euyvMP_UYtWkpaCVOhJpSg/4W4hVE6.jpg?1798016917
+END:VEVENT
+BEGIN:VEVENT
+UID:2635@stopgame.sched-alert-bot
+DTSTAMP:20261223T150300Z
+LAST-MODIFIED:20261223T150300Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261227T150000
+DTEND;TZID=Europe/Moscow:20261227T170000
+SUMMARY:БЕГУЩИЙ ПО ЛЕЗВИЮ 2099\, РОККИ - ЭТО Я | Укрась прощальное утро ц
+ ветами обещания\, Скарлет [Кинологи]
+DESCRIPTION:Илья Шарифов\, Максим Солодилов\, Михаил Галкин\n\nTwitch: ht
+ tps://www.twitch.tv/stopgameru\nYouTube: https://www.youtube.com/@Stopga
+ meRuOnline/live\nВеб-календарь: https://viktor-235.github.io/sched-alert
+ -calendars/stopgame/\nStopGame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
 END:VEVENT
 BEGIN:VEVENT
 UID:2644@stopgame.sched-alert-bot
