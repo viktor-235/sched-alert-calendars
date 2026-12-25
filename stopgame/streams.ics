@@ -3540,11 +3540,11 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2632@stopgame.sched-alert-bot
-DTSTAMP:20261225T200200Z
-LAST-MODIFIED:20261225T200200Z
-SEQUENCE:3
-DTSTART;TZID=Europe/Moscow:20261225T230000
-DTEND;TZID=Europe/Moscow:20261226T010000
+DTSTAMP:20261225T224600Z
+LAST-MODIFIED:20261225T224600Z
+SEQUENCE:4
+DTSTART;TZID=Europe/Moscow:20261225T230200
+DTEND;TZID=Europe/Moscow:20261226T014600
 SUMMARY:Карновал квестов. Blade Runner (эфир четвёртый)
 DESCRIPTION:Заканчиваем год\, заканчиваем игру.\n\nДмитрий Карнов\n\nTwit
  ch: https://www.twitch.tv/stopgameru\nYouTube: https://www.youtube.com/@
@@ -3556,22 +3556,22 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2633@stopgame.sched-alert-bot
-DTSTAMP:20261225T223800Z
-LAST-MODIFIED:20261225T223800Z
-SEQUENCE:0
+DTSTAMP:20261225T223900Z
+LAST-MODIFIED:20261225T223900Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261226T130000
 DTEND;TZID=Europe/Moscow:20261226T150000
 SUMMARY:Active Matter. Лутаем расколотую мультивселенную [Шутерок под Коф
  еёк]
 DESCRIPTION:Мы задолжали вам активного геймплея и стартанули снова шутеро
- к. Совершенно не жалея нашего дисплея откатаем жестко\, да под кофеёк!\n
+ к. Совершенно не жалея нашего дисплея откатаем жёстко\, да под кофеёк!\n
  \nМихаил Галкин\, Денис Старков\n\nTwitch: https://www.twitch.tv/stopgam
  eru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календ
  арь: https://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopG
  ame: https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 26/c583x325/yFjJCFwFyVG8XTJ2QRQffg/A-B0QIHnS.jpg?1798238253
+ 26/c583x325/yFjJCFwFyVG8XTJ2QRQffg/A-B0QIHnS.jpg?1798238288
 END:VEVENT
 BEGIN:VEVENT
 UID:2643@stopgame.sched-alert-bot
