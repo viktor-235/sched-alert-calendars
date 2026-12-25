@@ -3555,6 +3555,25 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  21/c583x325/_829BU0u754C_zDX86zeJA/1GLjDYpl.jpg?1798227068
 END:VEVENT
 BEGIN:VEVENT
+UID:2633@stopgame.sched-alert-bot
+DTSTAMP:20261225T223800Z
+LAST-MODIFIED:20261225T223800Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261226T130000
+DTEND;TZID=Europe/Moscow:20261226T150000
+SUMMARY:Active Matter. Лутаем расколотую мультивселенную [Шутерок под Коф
+ еёк]
+DESCRIPTION:Мы задолжали вам активного геймплея и стартанули снова шутеро
+ к. Совершенно не жалея нашего дисплея откатаем жестко\, да под кофеёк!\n
+ \nМихаил Галкин\, Денис Старков\n\nTwitch: https://www.twitch.tv/stopgam
+ eru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календ
+ арь: https://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopG
+ ame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 26/c583x325/yFjJCFwFyVG8XTJ2QRQffg/A-B0QIHnS.jpg?1798238253
+END:VEVENT
+BEGIN:VEVENT
 UID:2643@stopgame.sched-alert-bot
 DTSTAMP:20261223T090901Z
 LAST-MODIFIED:20261223T090901Z
