@@ -3520,11 +3520,11 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2640@stopgame.sched-alert-bot
-DTSTAMP:20261225T150500Z
-LAST-MODIFIED:20261225T150500Z
-SEQUENCE:4
-DTSTART;TZID=Europe/Moscow:20261225T180000
-DTEND;TZID=Europe/Moscow:20261225T200000
+DTSTAMP:20261225T194300Z
+LAST-MODIFIED:20261225T194300Z
+SEQUENCE:5
+DTSTART;TZID=Europe/Moscow:20261225T180500
+DTEND;TZID=Europe/Moscow:20261225T224300
 SUMMARY:[Олимпиада StopGame: День 5] Герои не спелунькают
 DESCRIPTION:В пятницу вечером редакция StopGame вместо того\, чтобы рассл
  абляться в рамках Олимпиады посетит солнечный футуризм Overwatch\, чтобы
