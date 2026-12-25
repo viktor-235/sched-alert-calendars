@@ -3520,9 +3520,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2640@stopgame.sched-alert-bot
-DTSTAMP:20261223T090901Z
-LAST-MODIFIED:20261223T090901Z
-SEQUENCE:1
+DTSTAMP:20261225T143100Z
+LAST-MODIFIED:20261225T143100Z
+SEQUENCE:2
 DTSTART;TZID=Europe/Moscow:20261225T180000
 DTEND;TZID=Europe/Moscow:20261225T200000
 SUMMARY:[Олимпиада StopGame: День 5] Герои не спелунькают
@@ -3536,7 +3536,7 @@ DESCRIPTION:В пятницу вечером редакция StopGame вмес�
  /live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 23/c583x325/mZNitQqsZ77HgTw4It8L6Q/hdCbRprPR.jpg?1798016905
+ 23/c583x325/mZNitQqsZ77HgTw4It8L6Q/hdCbRprPR.jpg?1798209009
 END:VEVENT
 BEGIN:VEVENT
 UID:2632@stopgame.sched-alert-bot
