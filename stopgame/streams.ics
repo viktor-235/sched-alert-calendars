@@ -3540,9 +3540,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2632@stopgame.sched-alert-bot
-DTSTAMP:20261221T123200Z
-LAST-MODIFIED:20261221T123200Z
-SEQUENCE:0
+DTSTAMP:20261225T193200Z
+LAST-MODIFIED:20261225T193200Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261225T230000
 DTEND;TZID=Europe/Moscow:20261226T010000
 SUMMARY:Карновал квестов. Blade Runner (эфир четвёртый)
@@ -3552,7 +3552,7 @@ DESCRIPTION:Заканчиваем год\, заканчиваем игру.\n\n
  -alert-calendars/stopgame/\nStopGame: https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 21/c583x325/_829BU0u754C_zDX86zeJA/1GLjDYpl.jpg?1797856299
+ 21/c583x325/_829BU0u754C_zDX86zeJA/1GLjDYpl.jpg?1798227068
 END:VEVENT
 BEGIN:VEVENT
 UID:2643@stopgame.sched-alert-bot
