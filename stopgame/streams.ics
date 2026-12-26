@@ -3594,18 +3594,20 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2635@stopgame.sched-alert-bot
-DTSTAMP:20261223T150300Z
-LAST-MODIFIED:20261223T150300Z
-SEQUENCE:0
+DTSTAMP:20261226T082900Z
+LAST-MODIFIED:20261226T082900Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261227T150000
 DTEND;TZID=Europe/Moscow:20261227T170000
-SUMMARY:БЕГУЩИЙ ПО ЛЕЗВИЮ 2099\, РОККИ - ЭТО Я | Укрась прощальное утро ц
- ветами обещания\, Скарлет [Кинологи]
+SUMMARY:ГАРРИ ПОТТЕР (2026) | Укрась прощальное утро цветами обещания\, С
+ карлет [Кинологи]
 DESCRIPTION:Илья Шарифов\, Максим Солодилов\, Михаил Галкин\n\nTwitch: ht
  tps://www.twitch.tv/stopgameru\nYouTube: https://www.youtube.com/@Stopga
  meRuOnline/live\nВеб-календарь: https://viktor-235.github.io/sched-alert
  -calendars/stopgame/\nStopGame: https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 26/c583x325/Jim8YV6lMXYoT_UEgDmR1A/0ok0tKd.jpg?1798273706
 END:VEVENT
 BEGIN:VEVENT
 UID:2644@stopgame.sched-alert-bot
