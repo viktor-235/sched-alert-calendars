@@ -3594,9 +3594,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2634@stopgame.sched-alert-bot
-DTSTAMP:20261226T092000Z
-LAST-MODIFIED:20261226T092000Z
-SEQUENCE:0
+DTSTAMP:20261226T183100Z
+LAST-MODIFIED:20261226T183100Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261226T220000
 DTEND;TZID=Europe/Moscow:20261227T000000
 SUMMARY:Индиана новогодняя
@@ -3607,8 +3607,8 @@ DESCRIPTION:Год уходит\, мы остаёмся.\n\nДмитрий Ка�
  chedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 26/c583x325/2IdzpHPB7-4Iecp9BOVdkw/indiana_main_1798276739.jpg?179827679
- 2
+ 26/c583x325/2IdzpHPB7-4Iecp9BOVdkw/indiana_main_1798276739.jpg?179830980
+ 9
 END:VEVENT
 BEGIN:VEVENT
 UID:2635@stopgame.sched-alert-bot
