@@ -3556,9 +3556,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2633@stopgame.sched-alert-bot
-DTSTAMP:20261225T223900Z
-LAST-MODIFIED:20261225T223900Z
-SEQUENCE:1
+DTSTAMP:20261226T093100Z
+LAST-MODIFIED:20261226T093100Z
+SEQUENCE:2
 DTSTART;TZID=Europe/Moscow:20261226T130000
 DTEND;TZID=Europe/Moscow:20261226T150000
 SUMMARY:Active Matter. Лутаем расколотую мультивселенную [Шутерок под Коф
@@ -3571,7 +3571,7 @@ DESCRIPTION:Мы задолжали вам активного геймплея �
  ame: https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 26/c583x325/yFjJCFwFyVG8XTJ2QRQffg/A-B0QIHnS.jpg?1798238288
+ 26/c583x325/yFjJCFwFyVG8XTJ2QRQffg/A-B0QIHnS.jpg?1798277409
 END:VEVENT
 BEGIN:VEVENT
 UID:2643@stopgame.sched-alert-bot
