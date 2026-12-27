@@ -3629,9 +3629,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2644@stopgame.sched-alert-bot
-DTSTAMP:20261223T090902Z
-LAST-MODIFIED:20261223T090902Z
-SEQUENCE:1
+DTSTAMP:20261227T143100Z
+LAST-MODIFIED:20261227T143100Z
+SEQUENCE:2
 DTSTART;TZID=Europe/Moscow:20261227T180000
 DTEND;TZID=Europe/Moscow:20261227T200000
 SUMMARY:[Олимпиада StopGame: Финал] Мультивселенский мордобой и спидран-э
@@ -3645,7 +3645,7 @@ DESCRIPTION:И вот он — финал Олимпиады StopGame! Откр�
  ame: https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 23/c583x325/X1-t9xN1krRji-2xUFTBxw/uBURuYm.jpg?1798016930
+ 23/c583x325/X1-t9xN1krRji-2xUFTBxw/uBURuYm.jpg?1798381809
 END:VEVENT
 BEGIN:VEVENT
 UID:2652@stopgame.sched-alert-bot
