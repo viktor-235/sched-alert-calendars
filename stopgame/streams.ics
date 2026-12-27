@@ -3612,9 +3612,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2635@stopgame.sched-alert-bot
-DTSTAMP:20261226T082900Z
-LAST-MODIFIED:20261226T082900Z
-SEQUENCE:1
+DTSTAMP:20261227T113100Z
+LAST-MODIFIED:20261227T113100Z
+SEQUENCE:2
 DTSTART;TZID=Europe/Moscow:20261227T150000
 DTEND;TZID=Europe/Moscow:20261227T170000
 SUMMARY:ГАРРИ ПОТТЕР (2026) | Укрась прощальное утро цветами обещания\, С
@@ -3625,7 +3625,7 @@ DESCRIPTION:Илья Шарифов\, Максим Солодилов\, Миха
  -calendars/stopgame/\nStopGame: https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
- 26/c583x325/Jim8YV6lMXYoT_UEgDmR1A/0ok0tKd.jpg?1798273706
+ 26/c583x325/Jim8YV6lMXYoT_UEgDmR1A/0ok0tKd.jpg?1798371009
 END:VEVENT
 BEGIN:VEVENT
 UID:2644@stopgame.sched-alert-bot
