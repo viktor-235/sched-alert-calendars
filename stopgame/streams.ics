@@ -3647,4 +3647,22 @@ URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  23/c583x325/X1-t9xN1krRji-2xUFTBxw/uBURuYm.jpg?1798016930
 END:VEVENT
+BEGIN:VEVENT
+UID:2652@stopgame.sched-alert-bot
+DTSTAMP:20261227T111700Z
+LAST-MODIFIED:20261227T111700Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261228T180000
+DTEND;TZID=Europe/Moscow:20261228T200000
+SUMMARY:Ларёк на улице Ленина
+DESCRIPTION:Проходим демку\, болтаем с разработчиками игры.\n\nVOKSHO4KA\
+ , Дмитрий Карнов\n\nTwitch: https://www.twitch.tv/stopgameru\nYouTube: h
+ ttps://www.youtube.com/@StopgameRuOnline/live\nВеб-календарь: https://vi
+ ktor-235.github.io/sched-alert-calendars/stopgame/\nStopGame: https://st
+ opgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 28/c583x325/JbExNIGGmQdi51gF5b2lLw/larek_na_ulice_lenina_main_1798370104
+ .jpg?1798370168
+END:VEVENT
 END:VCALENDAR
