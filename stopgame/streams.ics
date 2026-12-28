@@ -3665,4 +3665,19 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  28/c583x325/JbExNIGGmQdi51gF5b2lLw/larek_na_ulice_lenina_main_1798370104
  .jpg?1798370168
 END:VEVENT
+BEGIN:VEVENT
+UID:2646@stopgame.sched-alert-bot
+DTSTAMP:20261228T105700Z
+LAST-MODIFIED:20261228T105700Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20261230T180000
+DTEND;TZID=Europe/Moscow:20261230T200000
+SUMMARY:[Взвешенный Итог]
+DESCRIPTION:Даём ответы на вопросы\, которые никто не задавал.\n\nМихаил 
+ Галкин\, Зулин\, Дмитрий Карнов\n\nTwitch: https://www.twitch.tv/stopgam
+ eru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календ
+ арь: https://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopG
+ ame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+END:VEVENT
 END:VCALENDAR
