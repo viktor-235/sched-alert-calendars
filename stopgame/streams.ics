@@ -3667,12 +3667,12 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2654@stopgame.sched-alert-bot
-DTSTAMP:20261228T220200Z
-LAST-MODIFIED:20261228T220200Z
-SEQUENCE:1
+DTSTAMP:20261228T223500Z
+LAST-MODIFIED:20261228T223500Z
+SEQUENCE:2
 DTSTART;TZID=Europe/Moscow:20261229T180000
 DTEND;TZID=Europe/Moscow:20261229T200000
-SUMMARY:Flatout: Ultimate Carnage. Афтерпати [Замес]
+SUMMARY:FlatOut: Ultimate Carnage. Афтерпати [Замес]
 DESCRIPTION:Закончилась первая Олимпиада StopGame. Подходит к концу и год
  . А это значит\, что настало самое время подвести некоторые итоги\, попу
  тно замесившись во FlatOut!\n\nИван Лоев\, Максим Солодилов\, Геннадий В
@@ -3684,7 +3684,7 @@ DESCRIPTION:Закончилась первая Олимпиада StopGame. П�
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  29/c583x325/R_i-z4CLt37x2gn0o4CC0Q/flatout_ultimate_carnage_afterpati_za
- mes_main_1798494885.jpg?1798495312
+ mes_main_1798494885.jpg?1798497247
 END:VEVENT
 BEGIN:VEVENT
 UID:2646@stopgame.sched-alert-bot
