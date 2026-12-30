@@ -3688,17 +3688,19 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2646@stopgame.sched-alert-bot
-DTSTAMP:20261228T105700Z
-LAST-MODIFIED:20261228T105700Z
-SEQUENCE:0
+DTSTAMP:20261230T144100Z
+LAST-MODIFIED:20261230T144100Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20261230T180000
 DTEND;TZID=Europe/Moscow:20261230T200000
 SUMMARY:[Взвешенный Итог]
-DESCRIPTION:Даём ответы на вопросы\, которые никто не задавал.\n\nМихаил 
- Галкин\, Зулин\, Дмитрий Карнов\n\nTwitch: https://www.twitch.tv/stopgam
- eru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календ
- арь: https://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopG
- ame: https://stopgame.ru/live_schedule
+DESCRIPTION:Закрываем год!\n\nМихаил Галкин\, Зулин\, Дмитрий Карнов\n\nT
+ witch: https://www.twitch.tv/stopgameru\nYouTube: https://www.youtube.co
+ m/@StopgameRuOnline/live\nВеб-календарь: https://viktor-235.github.io/sc
+ hed-alert-calendars/stopgame/\nStopGame: https://stopgame.ru/live_schedu
+ le
 URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
+ 30/c583x325/ELJAd1YTNy1qFd9VCoBPrg/jpdxEVjbn.jpg?1798641631
 END:VEVENT
 END:VCALENDAR
