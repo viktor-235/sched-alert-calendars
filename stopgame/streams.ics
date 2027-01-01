@@ -3704,4 +3704,18 @@ URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
  30/c583x325/ELJAd1YTNy1qFd9VCoBPrg/jpdxEVjbn.jpg?1798641694
 END:VEVENT
+BEGIN:VEVENT
+UID:2653@stopgame.sched-alert-bot
+DTSTAMP:20270101T072200Z
+LAST-MODIFIED:20270101T072200Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20270103T150000
+DTEND;TZID=Europe/Moscow:20270103T170000
+SUMMARY:НОВИНКИ | Свадебная ваза\, Кабан-секач [Кинологи]
+DESCRIPTION:Илья Шарифов\, Максим Солодилов\n\nTwitch: https://www.twitch
+ .tv/stopgameru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\
+ nВеб-календарь: https://viktor-235.github.io/sched-alert-calendars/stopg
+ ame/\nStopGame: https://stopgame.ru/live_schedule
+URL:https://www.twitch.tv/stopgameru
+END:VEVENT
 END:VCALENDAR
