@@ -3706,9 +3706,9 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2650@stopgame.sched-alert-bot
-DTSTAMP:20270101T172800Z
-LAST-MODIFIED:20270101T172800Z
-SEQUENCE:0
+DTSTAMP:20270102T093200Z
+LAST-MODIFIED:20270102T093200Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20270102T130000
 DTEND;TZID=Europe/Moscow:20270102T150000
 SUMMARY:Rage 2. Бодрый постапокалипсис [Шутерок под Кофеёк]
@@ -3720,7 +3720,7 @@ DESCRIPTION:Стреляем в противников. Пьём кофе. До�
  pgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2027/01/
- 01/c583x325/zj3SZlkIOit6ce9PaULpIQ/rgyHT3Ij.jpg?1798824440
+ 01/c583x325/zj3SZlkIOit6ce9PaULpIQ/rgyHT3Ij.jpg?1798882268
 END:VEVENT
 BEGIN:VEVENT
 UID:2653@stopgame.sched-alert-bot
