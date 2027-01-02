@@ -3741,20 +3741,20 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2027/01/
 END:VEVENT
 BEGIN:VEVENT
 UID:2659@stopgame.sched-alert-bot
-DTSTAMP:20270101T215100Z
-LAST-MODIFIED:20270101T215100Z
-SEQUENCE:0
+DTSTAMP:20270102T133200Z
+LAST-MODIFIED:20270102T133200Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20270104T180000
 DTEND;TZID=Europe/Moscow:20270104T200000
 SUMMARY:Хорошие игры\, которые вы могли пропустить в 2026-м
-DESCRIPTION:Мини-марафон хороших игр\, которые мы обошли вниманием в 2026
-  году.\n\nГеннадий Воробьев\n\nTwitch: https://www.twitch.tv/stopgameru\
- nYouTube: https://www.youtube.com/@StopgameRuOnline/live\nВеб-календарь:
-  https://viktor-235.github.io/sched-alert-calendars/stopgame/\nStopGame:
-  https://stopgame.ru/live_schedule
+DESCRIPTION:Постновогодний мини-марафон хороших игр\, которые мы обошли в
+ ниманием в 2026 году.\n\nГеннадий Воробьев\n\nTwitch: https://www.twitch
+ .tv/stopgameru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\
+ nВеб-календарь: https://viktor-235.github.io/sched-alert-calendars/stopg
+ ame/\nStopGame: https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
 IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2027/01/
  04/c583x325/8V8_SyRtWvsKjBS43nWTuw/horoshie_igry_kotorye_vy_mogli_propus
- tit_v_2026_m_main_1798840050.jpg?1798840222
+ tit_v_2026_m_main_1798840050.jpg?1798896707
 END:VEVENT
 END:VCALENDAR
