@@ -3724,17 +3724,20 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2027/01/
 END:VEVENT
 BEGIN:VEVENT
 UID:2653@stopgame.sched-alert-bot
-DTSTAMP:20270101T072200Z
-LAST-MODIFIED:20270101T072200Z
-SEQUENCE:0
+DTSTAMP:20270102T110602Z
+LAST-MODIFIED:20270102T110602Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Moscow:20270103T150000
 DTEND;TZID=Europe/Moscow:20270103T170000
-SUMMARY:НОВИНКИ | Свадебная ваза\, Кабан-секач [Кинологи]
+SUMMARY:НОВЫЕ ПОХОЖДЕНИЯ КЛИФФА БУТА | Свадебная ваза\, Кабан-секач [Кино
+ логи]
 DESCRIPTION:Илья Шарифов\, Максим Солодилов\n\nTwitch: https://www.twitch
  .tv/stopgameru\nYouTube: https://www.youtube.com/@StopgameRuOnline/live\
  nВеб-календарь: https://viktor-235.github.io/sched-alert-calendars/stopg
  ame/\nStopGame: https://stopgame.ru/live_schedule
 URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2027/01/
+ 02/c583x325/-Kyo_9VrLkh821ZhNs2JEA/V3PwvyP51.jpg?1798887904
 END:VEVENT
 BEGIN:VEVENT
 UID:2659@stopgame.sched-alert-bot
