@@ -3758,4 +3758,23 @@ IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2027/01/
  04/c583x325/8V8_SyRtWvsKjBS43nWTuw/horoshie_igry_kotorye_vy_mogli_propus
  tit_v_2026_m_main_1798840050.jpg?1798897002
 END:VEVENT
+BEGIN:VEVENT
+UID:2664@stopgame.sched-alert-bot
+DTSTAMP:20270102T182900Z
+LAST-MODIFIED:20270102T182900Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Moscow:20270105T180000
+DTEND;TZID=Europe/Moscow:20270105T200000
+SUMMARY:Deus Ex: Human Revolution. Это же буквально 2027!
+DESCRIPTION:Мы живём прямо как в игре Deus Ex: Human Revolution! Нет\, я 
+ в неё не играл\, но там же тоже 2027 год.\n\nФлоппи\, Анастасия Коноплёв
+ а\n\nTwitch: https://www.twitch.tv/stopgameru\nYouTube: https://www.yout
+ ube.com/@StopgameRuOnline/live\nВеб-календарь: https://viktor-235.github
+ .io/sched-alert-calendars/stopgame/\nStopGame: https://stopgame.ru/live_
+ schedule
+URL:https://www.twitch.tv/stopgameru
+IMAGE;VALUE=URI;DISPLAY=BADGE:https://images.stopgame.ru/streams/2027/01/
+ 05/c583x325/zuUWkrn_fhaCKDyhTAVtow/deus_ex_human_revolution_eto_zhe_bukv
+ alno_2027_main_1798914190.jpg?1798914526
+END:VEVENT
 END:VCALENDAR
